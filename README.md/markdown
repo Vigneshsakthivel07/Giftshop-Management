@@ -1,0 +1,39 @@
+# GiftShop - Java Swing + JDBC
+
+
+## Overview
+A simple Gift Shop management desktop application using Java Swing and JDBC (MySQL). Supports CRUD for products.
+
+
+## Prerequisites
+- JDK 11+ (JDK 17 recommended)
+- Maven
+- MySQL server (or change to SQLite and adjust JDBC driver)
+
+
+## Setup steps
+1. Import project into your IDE (IntelliJ/Eclipse) as a Maven project.
+2. Run the SQL script `sql/giftshop_schema.sql` in your MySQL server to create the database and sample data.
+3. Update DB credentials in `src/main/java/com/example/giftshop/util/DBConnection.java` (URL, USER, PASS).
+4. Build and run:
+- From terminal: `mvn clean compile exec:java -Dexec.mainClass="com.example.giftshop.ui.MainFrame"`
+- Or run `MainFrame` from your IDE.
+
+
+## Notes
+- If using a remote DB, ensure network access and correct JDBC URL.
+- For production, use proper password storage and avoid embedding secrets in code.
+
+
+## Teamwork
+- Backend: work on DAO and DBConnection
+- UI: work on Swing components and user flows
+- QA: test CRUD operations and edge cases
+- Docs: keep README and SQL script updated
+```
+
+
+---
+
+
+END OF PROJECT FILES

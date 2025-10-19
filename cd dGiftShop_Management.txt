@@ -1,0 +1,3 @@
+cd d:\GiftShop_Management
+mvn clean compile
+java -cp "target\classes;lib\mysql-connector-j-9.4.0.jar" com.example.giftshop.ui.LoginFrame

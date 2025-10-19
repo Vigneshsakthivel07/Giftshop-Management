@@ -1,0 +1,13 @@
+com\example\giftshop\ui\MainFrame$2.class
+com\example\giftshop\util\DBConnection.class
+com\example\giftshop\ui\MainFrame$1.class
+com\example\giftshop\ui\RegisterFrame.class
+com\example\giftshop\dao\ProductDAO.class
+com\example\giftshop\ui\MainFrame.class
+com\example\giftshop\util\PasswordUtil.class
+com\example\giftshop\TestConnection.class
+com\example\giftshop\ui\MainFrame$3.class
+com\example\giftshop\ui\LoginFrame.class
+com\example\giftshop\model\User.class
+com\example\giftshop\dao\UserDAO.class
+com\example\giftshop\model\Product.class
